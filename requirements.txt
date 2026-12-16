@@ -1,0 +1,15 @@
+
+streamlit
+langchain
+langchain-groq
+langchain-community
+pypdf
+python-dotenv
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+langchain-chroma
+python-dotenv
+beautifulsoup4
+lxml
+youtube-transcript-api
