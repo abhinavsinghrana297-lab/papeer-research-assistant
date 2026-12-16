@@ -1,4 +1,5 @@
-# Papeer – Research Paper Assistant
+# Papeer – Research Paper Assistant 
+https://papeer-research-assistant.streamlit.app/
 
 Papeer is a Retrieval-Augmented Generation (RAG) based AI assistant that helps users understand research papers and other sources of information.
 
